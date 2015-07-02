@@ -4,3 +4,4 @@
 
 ## [[CPanel Database Wizard|cpanel]]
 ## [[phpMyAdmin|phpmyadmin]]
+## [[Creating the Database Tables||dbtables]]
