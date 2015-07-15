@@ -4,7 +4,7 @@
 
 If your web hosting provider uses CPanel, you will see a page similar to the image below after you log in to your control panel (normally by adding `/cpanel` after your domain name).
 
-> ![Typical CPanel screenshot](images/cpanel.jpg)
+> ![Typical CPanel screenshot](https://github.com/peacenews/ecosystem/tree/master/docs/images/cpanel.jpg)
 
 Somewhere on your CPanel homepage you will find a section named `Databases`, inside which you should find the `MySQL Database Wizard` icon. Click on it to create your `ecosystem` database.
 
