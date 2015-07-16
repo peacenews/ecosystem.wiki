@@ -4,7 +4,7 @@
 
 If your web hosting provider uses CPanel, you will see a page similar to the image below after you log in to your control panel (normally by adding `/cpanel` after your domain name).
 
-> ![Typical CPanel screenshot](https://github.com/peacenews/ecosystem/blob/master/docs/images/cpanel.png)
+![Typical CPanel screenshot](https://github.com/peacenews/ecosystem/blob/master/docs/images/cpanel.png)
 
 Somewhere on your CPanel homepage you will find a section named `Databases`, inside which you should find the `MySQL Database Wizard` icon. Click on it to create your `ecosystem` database.
 
@@ -13,7 +13,7 @@ Somewhere on your CPanel homepage you will find a section named `Databases`, ins
 
 The first step is to decide on a name to call your `ecosystem` database. The choice of name is up to you, but we are using `ecosystem` in the image below.
 
-> ![mySql Wizard step 1](IMAGES/mysql_wizard1.png)
+![mySql Wizard step 1](https://github.com/peacenews/ecosystem/blob/master/docs/images/mysql_wizard1.png)
 
 _**Note:** The actual database name (in the above example) is `admin_ecosystem`. CPanel automatically prepends whatever name you give it with your own username. This is normal practice for shared web hosting._
 
@@ -23,7 +23,7 @@ Now move to the `Next Step`.
 
 Now that your database was successfully added, you must create a database username and password for it. This username/password combination is specifically for your database, and it will be used later in `ecosystem` to give it access to this database.
 
-> [wizard image 2 here]
+![mySql Wizard step 2](https://github.com/peacenews/ecosystem/blob/master/docs/images/mysql_wizard2.png)
 
 Your CPanel username once again prepends whatever database username you enter. In the above example, our database username is `admin_dbuser`.
 
@@ -33,7 +33,7 @@ Once you are happy with your username/password, click `Create User`.
 
 Now that your database has been created and you have made a username to connect to it, it is time to choose the permissions your database user has when interacting with the database.
 
-> [wizard image 3 here]
+![mySql Wizard step 3](https://github.com/peacenews/ecosystem/blob/master/docs/images/mysql_wizard3.png)
 
 In this case, choose `All Privileges` so that your database user can do whatever it likes in your database.
 
@@ -45,7 +45,7 @@ When all privileges are selected, click `Next Step`.
 
 Nothing to do here :-) except confirm that the privileges have been set on your database.
 
-> [wizard image 4 here]
+![mySql Wizard step 4](https://github.com/peacenews/ecosystem/blob/master/docs/images/mysql_wizard4.png)
 
 #### A Note about your Database Username
 
