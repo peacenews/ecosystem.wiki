@@ -8,13 +8,13 @@ If you have reached this page, it is assumed that you have already created your 
 
 Creating the database tables are done from within the `phpMyAdmin` package. Find it on your CPanel homepage and click it.
 
-> [cpanel homepage image here]
+![CPanel Homepage](https://github.com/peacenews/ecosystem/blob/master/docs/images/cpanel.png)
 
 ### For those that used the Wizard
 
 If you used the MySQLWizard to create your database, the following image shows an example of the phpMyAdmin screen.
 
-> [phpMyAdmin start page image here]
+![phpMyAdmin Start](https://github.com/peacenews/ecosystem/blob/master/docs/images/phpmyadmin_start.png)
 
 ## Entering the SQL Script
 
@@ -22,7 +22,7 @@ If you used the MySQLWizard to create your database, the following image shows a
 
 To help set up the database, the `ecosystem` GitHub repository has a file named `zylum_plain.sql` in the root of the project. Download this file and open it in Windows `Notepad` or any other text editor your system supports.
 
-> [sql script in notepad image here]
+![ecosystem SQL script in notepad](https://github.com/peacenews/ecosystem/blob/master/docs/images/notepad_sql.png)
 
 In Notepad, click `Edit -> Select All` then `Edit -> Copy` to copy the entire SQL script to the clipboard.
 
@@ -34,24 +34,24 @@ Now switch back to your web browser showing the phpMyAdmin homepage.
 
 After clicking your database name, click the `SQL` tab in the menu bar ...
 
-> [phpMyAdmin sql tab image 1 here]
+![phpMyAdmin SQL tab](https://github.com/peacenews/ecosystem/blob/master/docs/images/phpmyadmin_sql1.png)
 
 ... notice that the caption tells you the name of your database in which it will run the SQL query.
 
 
 Click inside the script window and paste the copied SQL script into it ...
 
-> [phpMyAdmin sql tab image 2 here]
+![phpMyAdmin SQL pasted into script area](https://github.com/peacenews/ecosystem/blob/master/docs/images/phpmyadmin_sql2.png)
 
 ... now click `Go`.
 
 If all goes well, you should see an `empty result set` message ...
 
-> [phpMyAdmin sql tab image 3 here]
+![phpMyAdmin SQL results](https://github.com/peacenews/ecosystem/blob/master/docs/images/phpmyadmin_sql3.png)
 
 Click on the `Structure` tab and (assuming all went well) you will see all the database tables that the SQL script created ...
 
-> [phpMyAdmin structure tab image here]
+![phpMyAdmin Structure](https://github.com/peacenews/ecosystem/blob/master/docs/images/phpmyadmin_structure.png)
 
 ## All Done
 
